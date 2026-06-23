@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "muteonminimize",
+  "version": "${version}",
+  "name": "Mute on Minimize",
+  "description": "Automatically mutes Minecraft when minimized/out of focus.",
+  "authors": [
+    "explode"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/mute-on-minimize/",
+    "sources": "https://github.com/TotallyNotLuis/mute-on-minimize"
+  },
+  "license": "MIT",
+  "icon": "assets/muteonminimize/icon.png",
+  "environment": "client",
+  "entrypoints": {},
+  "mixins": [
+    "muteonminimize.client.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "${minecraft_version}"
+  }
+}
